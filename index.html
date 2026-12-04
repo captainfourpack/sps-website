@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPS | Siam Pickleball Social Club</title>
+  <!-- Remove the next line when Rose agrees to go public, so search engines can list the site. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Siam Pickleball Social Club: a pickleball community for every level in Sukhumvit, Bangkok.">
+  <link rel="icon" href="assets/logo-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <img src="assets/logo-512.png" alt="SPS crest" width="44" height="44">
+      <span data-t="club_name">Siam Pickleball Social Club</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#sessions" data-label="nav_sessions"></a>
+      <a href="#events" data-label="nav_events"></a>
+      <a href="#courts" data-label="nav_courts"></a>
+      <a href="#membership" data-label="nav_membership"></a>
+      <a href="#sponsors" data-label="nav_sponsors"></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">ไทย</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <img class="crest" src="assets/logo-512.png" alt="Siam Pickleball Social Club crest" width="220" height="220">
+        <div class="hero-copy">
+          <h1 data-t="hero_title"></h1>
+          <p class="lead" data-t="hero_text"></p>
+          <p class="slogan" data-t="slogan"></p>
+          <div class="cta-row">
+            <a class="btn btn-primary" data-href="reclub_url" data-t="hero_button" target="_blank" rel="noopener"></a>
+            <span class="code"><span data-label="club_code"></span> <strong data-t="join_code"></strong></span>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><strong data-t="members_count"></strong><span data-label="stat_members"></span></div>
+        <div><strong id="stat-sessions"></strong><span data-label="stat_sessions"></span></div>
+        <div><strong id="stat-courts"></strong><span data-label="stat_courts"></span></div>
+      </div>
+    </section>
+
+    <section id="sessions" class="band">
+      <h2 data-t="sessions_title"></h2>
+      <p class="sub" data-t="sessions_text"></p>
+      <div class="grid sessions" id="sessions-list"></div>
+    </section>
+
+    <section id="events" class="band alt">
+      <h2 data-t="events_title"></h2>
+      <p class="sub" data-t="events_text"></p>
+      <div class="grid events" id="events-list"></div>
+    </section>
+
+    <section id="mvp" class="band" hidden>
+      <h2 data-t="mvp_title"></h2>
+      <p class="sub" data-t="mvp_text"></p>
+      <div class="grid mvp" id="mvp-list"></div>
+    </section>
+
+    <section id="courts" class="band">
+      <h2 data-t="courts_title"></h2>
+      <p class="sub" data-t="courts_text"></p>
+      <div class="grid courts" id="courts-list"></div>
+    </section>
+
+    <section id="membership" class="band dark">
+      <div class="member-card">
+        <div>
+          <h2 data-t="membership_title"></h2>
+          <p class="price" data-t="membership_price"></p>
+          <p data-t="membership_text"></p>
+          <p class="muted" data-t="tshirt_text"></p>
+          <a class="btn btn-light" data-href="instagram_url" data-t="membership_button" target="_blank" rel="noopener"></a>
+        </div>
+        <ul class="perks" id="perks-list"></ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="band">
+      <h2 data-t="gallery_title"></h2>
+      <div class="gallery" id="gallery-list"></div>
+    </section>
+
+    <section id="sponsors" class="band alt">
+      <h2 data-t="sponsors_title"></h2>
+      <p class="sub" data-t="sponsors_text"></p>
+      <div class="grid sponsors" id="sponsors-list"></div>
+      <a class="btn btn-primary" data-href="instagram_url" data-t="sponsors_button" target="_blank" rel="noopener"></a>
+    </section>
+
+    <section id="join" class="band join">
+      <h2 data-t="join_title"></h2>
+      <ol class="steps">
+        <li data-t="join_step1"></li>
+        <li data-t="join_step2"></li>
+        <li data-t="join_step3"></li>
+      </ol>
+      <a class="btn btn-primary" data-href="reclub_url" data-t="hero_button" target="_blank" rel="noopener"></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo-512.png" alt="" width="56" height="56">
+    <p><strong data-t="club_name"></strong></p>
+    <p data-t="footer_text"></p>
+    <p><a data-href="instagram_url" target="_blank" rel="noopener">Instagram</a> · <a data-href="reclub_url" target="_blank" rel="noopener">Reclub</a></p>
+    <p class="source" id="source"></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data/demo-content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
